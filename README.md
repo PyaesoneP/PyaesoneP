@@ -15,7 +15,7 @@ My path into computing followed more than five years of medical education and cl
 
 I later graduated from Singapore Polytechnic with a **Diploma in Computer Engineering, Diploma with Merit, and a 3.94/4.00 GPA**. During a cybersecurity internship at Singapore's Land Transport Authority, I worked on endpoint hardening, security monitoring, and adversarial testing, improving measured CIS compliance from **44% to 89%**.
 
-At **Tiny Equations** (Jun–Oct 2026), an EdTech startup building a Learning OS for K-12 mathematics, I led a 3-engineer team that shipped a GraphRAG-based question-generation and grading pipeline in 9 days, owning the architecture and all production hardening. I also built the OCR/VLM benchmark that replaced their production document-AI baseline: a locally-run Qwen3-VL-4B beat it on both handwriting CER (0.022 vs 0.108) and word-level IoU (0.718 vs 0.611).
+At **Tiny Equations** (Jun-Oct 2026), an EdTech startup building a Learning OS for K-12 mathematics, I led a 3-engineer team that shipped a GraphRAG-based question-generation and grading pipeline in 9 days, owning the architecture and all production hardening. I also built the OCR/VLM benchmark that replaced their production document-AI baseline: a locally-run Qwen3-VL-4B beat it on both handwriting CER (0.022 vs 0.108) and word-level IoU (0.718 vs 0.611).
 
 I am now at **SUTD** reading Computer Science and Design as a **Trailblazers International Scholar**, and do undergraduate research with Dr. Rui Cao on diffusion-VLM weaknesses in visual verification.
 
@@ -85,8 +85,8 @@ A Three.js portfolio that represents my projects, skills, and career progression
 
 ## Writing
 
-- [Same weights, same prompt, different triage level](https://dev.to/pyaesonep/same-weights-same-prompt-different-triage-level-475i) — why quantised models produce different outputs across hardware, and what that means for reproducibility in safety-sensitive AI
-- [I opened a PR from bed using a 4-bit local model as the orchestrator](https://dev.to/pyaesonep/i-opened-a-pr-from-bed-using-a-4-bit-local-model-as-the-orchestrator-4e61) — a 35B-A3B MoE at 4-bit handles intent and dispatch while stronger agents implement; honest limitations included
+- [Same weights, same prompt, different triage level](https://dev.to/pyaesonep/same-weights-same-prompt-different-triage-level-475i) - why quantised models produce different outputs across hardware, and what that means for reproducibility in safety-sensitive AI
+- [I opened a PR from bed using a 4-bit local model as the orchestrator](https://dev.to/pyaesonep/i-opened-a-pr-from-bed-using-a-4-bit-local-model-as-the-orchestrator-4e61) - a 35B-A3B MoE at 4-bit handles intent and dispatch while stronger agents implement; honest limitations included
 
 ## Leadership
 
