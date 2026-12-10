@@ -1,6 +1,6 @@
 # Hi, I'm Pyae Sone
 
-**SUTD Computer Science & Design '30 · Trailblazers Scholar · Undergraduate Researcher (UROP) · Former AI/ML Engineer Intern**
+**SUTD Computer Science & Design '30 · Trailblazers Scholar · Incoming Director of ROOTech · Undergraduate Researcher (UROP) · Former AI/ML Engineer Intern**
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-Interactive_3D-7c3aed?style=flat&logo=web)](https://pyaesonep.github.io/neural-network-portfolio)
 [![Blog](https://img.shields.io/badge/Blog-dev.to-0A0A0A?style=flat&logo=devdotto&logoColor=white)](https://dev.to/pyaesonep)
@@ -88,6 +88,15 @@ A Three.js portfolio that represents my projects, skills, and career progression
 - [Same weights, same prompt, different triage level](https://dev.to/pyaesonep/same-weights-same-prompt-different-triage-level-475i) — why quantised models produce different outputs across hardware, and what that means for reproducibility in safety-sensitive AI
 - [I opened a PR from bed using a 4-bit local model as the orchestrator](https://dev.to/pyaesonep/i-opened-a-pr-from-bed-using-a-4-bit-local-model-as-the-orchestrator-4e61) — a 35B-A3B MoE at 4-bit handles intent and dispatch while stronger agents implement; honest limitations included
 
+## Leadership
+
+### Incoming Director of ROOTech, 15th ROOT (SUTD Robotics Club)
+
+Selected 7 Dec 2026 following the EnROOT leadership trial. ROOTech is ROOT's tech department: it owns the club website (root.sutd.edu.sg), digital forms, internal tools for other departments, event tech support, and *What The Hack* — with a seat on the club cabinet.
+
+- Scope from day one: leading a team, not shipping solo — my output is the team's output plus department health
+- Term begins with the DIVE: Into Leadership camp in January 2027
+
 ## Community
 
 **AI လေ့လာကြမယ် (Let's Learn AI Together)** — a free Burmese-language AI/ML education initiative I run on Facebook and TikTok, translating ML/DL concepts for students in Myanmar with limited access to English-language resources.
@@ -109,6 +118,7 @@ A Three.js portfolio that represents my projects, skills, and career progression
 ## Currently
 
 - Finishing SUTD Term 1, then deepening UROP work on diffusion-VLM physics evaluation
+- Preparing to take over as Director of ROOTech (Jan 2027): handover with the outgoing team and a listen-first first month
 - Keeping local-inference tooling and honest benchmarking going on a 12GB laptop
 - Open to **undergraduate research (RA/UROP)** in trustworthy AI, computer vision, medical AI, and educational AI
 - Targeting AI/ML internships for late 2027
