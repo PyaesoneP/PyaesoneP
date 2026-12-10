@@ -92,14 +92,14 @@ A Three.js portfolio that represents my projects, skills, and career progression
 
 ### Incoming Director of ROOTech, 15th ROOT (SUTD Robotics Club)
 
-Selected 7 Dec 2026 following the EnROOT leadership trial. ROOTech is ROOT's tech department: it owns the club website (root.sutd.edu.sg), digital forms, internal tools for other departments, event tech support, and *What The Hack* — with a seat on the club cabinet.
+Selected 7 Dec 2026 following the EnROOT leadership trial. ROOTech is ROOT's tech department: it owns the club website (root.sutd.edu.sg), digital forms, internal tools for other departments, event tech support, and *What The Hack* - with a seat on the club cabinet.
 
-- Scope from day one: leading a team, not shipping solo — my output is the team's output plus department health
+- Scope from day one: leading a team, not shipping solo - my output is the team's output plus department health
 - Term begins with the DIVE: Into Leadership camp in January 2027
 
 ## Community
 
-**AI လေ့လာကြမယ် (Let's Learn AI Together)** — a free Burmese-language AI/ML education initiative I run on Facebook and TikTok, translating ML/DL concepts for students in Myanmar with limited access to English-language resources.
+**AI လေ့လာကြမယ် (Let's Learn AI Together)** - a free Burmese-language AI/ML education initiative I run on Facebook and TikTok, translating ML/DL concepts for students in Myanmar with limited access to English-language resources.
 
 ## Technical toolkit
 
